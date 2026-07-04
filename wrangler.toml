@@ -1,4 +1,4 @@
-name = "t7t"          # must match your Worker's name in the dashboard
+name = 'clipboard'         # must match your Worker's name in the dashboard
 compatibility_date = "2026-07-04"
 
 [assets]
