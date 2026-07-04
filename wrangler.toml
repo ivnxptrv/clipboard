@@ -1,0 +1,5 @@
+name = "t7t"          # must match your Worker's name in the dashboard
+compatibility_date = "2026-07-04"
+
+[assets]
+directory = "./"      # serve files straight from the repo root
